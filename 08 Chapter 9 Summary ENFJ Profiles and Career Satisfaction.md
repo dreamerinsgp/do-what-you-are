@@ -12,8 +12,6 @@ Anna's career aligns with her Idealist values, utilizing her extraverted feeling
 
 Madeline, a dedicated special education teacher, initially pursued various interests before returning to her true calling in education. After experiencing burnout in a toxic school environment, she found fulfillment in her current role, focusing on innovative teaching methods to engage students with special needs. Here, she feels empowered and trusted,
 
-### Install Bookey App to Unlock Full Text and Audio
-
 ![](images/f7e268460dfa4633b7b5cf60d01f60e895711baaaebf54a5daa0548d417b94bb.jpg)
 
 ### Read, Share, Empower
@@ -39,8 +37,6 @@ The Rule
 ![](images/a26da7c3b4578fbef06e59533373929a1fd69c338d7c915821adc1d23673e6a1.jpg)
 
 Your learning not only brings knowledge but also allows you to earn points for charitable causes! For every 100 points you earn, a book will be donated to Africa.
-
-Free Trial with Bookey
 
 ![](images/7b6defaf0914e13ca8505cbf60225e0c61bd34fa8dc3db14e6add84274667cea.jpg)
 

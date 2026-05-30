@@ -18,8 +18,6 @@ At age 26, George has carved a niche for himself in video production, embracing 
 
 Alicia operates a sports camp with her husband, balancing multiple roles including staff supervision and marketing. Her empathetic leadership style fosters a positive environment. In her off-season, she engages in program development and volunteering, showcasing her resourcefulness and creativity.
 
-### Install Bookey App to Unlock Full Text and Audio
-
 ![](images/378e3a81b6fa6c2c1f2ef7834496974df1769292bbec5d133cc7232a001e6437.jpg)
 
 ![](images/a4a768dfee7963eb2310997dbebe80725e7cd8355f45298ddc28d067d4d952d2.jpg)
@@ -33,10 +31,6 @@ Alicia operates a sports camp with her husband, balancing multiple roles includi
 ![](images/c3258ae14bb1cd7a7b8bdf4aa9f2bde91a63d5fe22c89994e1fca1c42d0977ec.jpg)
 
 ![](images/64ea63f84d8e0149bfa6e7c5521cb2745dc2dd752e713ca4501227125a8b456e.jpg)
-
-Try Bookey App to read 1000+ summary of world best books
-
-### Unlock 1000+ Titles, 80+ Topics
 
 New titles added every week
 
@@ -93,8 +87,6 @@ Self-care
 ![](images/2d0d49d7aab11b56864301fbc7536b96fb6de766e98389534d9cbd6ea9f5830e.jpg)
 
 Mind & Spi
-
-### Insights of world best books
 
 ![](images/b059ac81c50f730168f3294031e5e739e2c8efa7852e8bf9ffb295d4654f14ed.jpg)
 

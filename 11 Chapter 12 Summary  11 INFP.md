@@ -20,6 +20,4 @@ Despite varied careers, Emily, Darren, and Dan share core needs that fulfill the
 
 2. Autonomy and control over their work processes.
 
-### Install Bookey App to Unlock Full Text and Audio
-
 ![](images/f48aa75c60e04480c360d8490d04b16e4fd6a8818fd3e8f8a1671151350d08fa.jpg)

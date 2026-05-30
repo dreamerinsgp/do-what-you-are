@@ -30,8 +30,6 @@
 
 Common Elements for ISFPs:
 
-### Install Bookey App to Unlock Full Text and Audio
-
 ![](images/b683e5fbca93908a76e7d26d53c01deef7b0bfb3bbc004e88829fdd6da3123f9.jpg)
 
 ### Read, Share, Empower
@@ -57,7 +55,5 @@ The Rule
 ![](images/b6e136ac3e9e2d32707776b76f8c06c4282ffe2082b90640e3ba64f53a5720e4.jpg)
 
 Your learning not only brings knowledge but also allows you to earn points for charitable causes! For every 100 points you earn, a book will be donated to Africa.
-
-Free Trial with Bookey
 
 ![](images/bda6c578180babaf23d0e34b3ffbf3aeabac46fa0fb89eb61e1347ab0a615aa3.jpg)

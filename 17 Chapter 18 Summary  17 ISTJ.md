@@ -14,15 +14,11 @@ Jackie, at 25, works as a special assistant in a nonprofit organization, managin
 
 Dave serves as vice president and director of property management for a real estate firm, overseeing operations for
 
-### Install Bookey App to Unlock Full Text and Audio
-
 ![](images/e3de5c592488b94d7c14a7a0d2aa0e4002ceac686c778fe01735a58a64cfeab5.jpg)
 
 ![](images/6741e1b722b7f44b99d5a5df426bd22a039a09bda4f40d9b115aa10089626467.jpg)
 
 ![](images/8f56a4721499a6994153b2531c91da944dc0ae057e4e2130d40d02edb202645e.jpg)
-
-## Why Bookey is must have App for Book Lovers
 
 ![](images/fd5613d41a34eb2c95538989c7fc7bc6e3ff3404f156bf50890c2d420d551c6b.jpg)
 

@@ -10,15 +10,11 @@ ENFJ: Extraverted, Intuitive, Feeling, Judging
 
 Overview: Characterized by warmth and a focus on relationships, ENFJs are natural leaders and empathetic communicators.
 
-## Install Bookey App to Unlock Full Text and Audio
-
 ![](images/a6083124c16fdb90ef396d2a6a5550da6b733257810c37694902a74e38725a91.jpg)
 
 ![](images/e1a496995b7f7cf97d6d1bec04a7447fc1888c0d13e86e9df81d9995a23a3ed0.jpg)
 
 ![](images/81c33b565c75eaa391c2bc2dbed54f8c3725a79a27ea5b0b3bacace815dd0d43.jpg)
-
-## Why Bookey is must have App for Book Lovers
 
 ![](images/c18aa8e3d5efa977ce74c4c94cb56e527b7bcac8c099913f79f64520bf38d3cd.jpg)
 

@@ -18,6 +18,4 @@ Professionals are encouraged to prepare clients for understanding their results 
 
 Providing Feedback to Clients
 
-### Install Bookey App to Unlock Full Text and Audio
-
 ![](images/e35fd32ced82eab0a9c47bd549f380110f48e3ce9fa9824e7310a2dc5160d9de.jpg)

@@ -16,17 +16,11 @@ troubleshooting and repair tasks. She finds the ever-changing nature of her work
 
 John's career as a stockbroker is marked by a high-energy environment where he thrives on the unpredictability of the market. He values his ability to make money for his clients and relishes the excitement of closing sales. Despite the demands of his job, including stress from market volatility, John finds fulfillment in his successes and enjoys the competitive nature of his work. He also notes a shift in his
 
-### Install Bookey App to Unlock Full Text and Audio
-
 ### App Store Editors' Choice
 
 ### Positive feedback
 
-tes after each book summary erstanding but also make the and engaging. Bookey has ling for me.
-
 ### Fantastic!!!
-
-I'm amazed by the variety of books and languages Bookey supports. It's not just an app, it's a gateway to global knowledge. Plus, earning points for charity is a big plus!
 
 ### José Botín
 
@@ -34,15 +28,9 @@ ding habit o's design ual growth
 
 ### Love it!
 
-Bookey offers me time to go through the important parts of a book. It also gives me enough idea whether or not I should purchase the whole book version or not! It is easy to use!
-
 ### Time saver!
 
-Bookey is my go-to app for summaries are concise, in curated. It's like having ac right at my fingertips!
-
 ### Awesome app!
-
-I love audiobooks but don't always have time to listen to the entire book! bookey allows me to get a summary of the highlights of the book I'm interested in! What a great concept !!!highly recommended!
 
 ### Beautiful App
 

@@ -10,8 +10,6 @@ MORE THAN 5AO ARM COPIES SOLD
 
 Discover Your Personality Type for a Fulfilling Career Path.
 
-Written by Bookey
-
 Check more about Do What You Are Summary
 
 Listen Do What You Are Audiobook
@@ -37,10 +35,6 @@ Paul D. Tieger is a leading authority on personality types and the author of fiv
 ![](images/cc99f2dc3c93c1fe7d934a0a4df2ba0a050d1b1a07b3ee056af7db0cc920f877.jpg)
 
 ![](images/c7c67c9cd4e2fa40cf0b780a1d830bdaff535d09bf3450f5687c7c163cb34cc7.jpg)
-
-Try Bookey App to read 1000+ summary of world best books
-
-### Unlock 1000+ Titles, 80+ Topics
 
 New titles added every week
 
@@ -97,8 +91,6 @@ Self-care
 ![](images/986f5c10acaab51a5823e2066a5d66d073c161392135a2c9480e67727be30828.jpg)
 
 Mind & Spi
-
-### Insights of world best books
 
 ![](images/e3cd7bfac8323829ecfd885121d180579274776c9a99c1084003166aa5aeb31a.jpg)
 
